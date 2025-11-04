@@ -1,0 +1,20 @@
+path: C:/Users/ASUS/PycharmProjects/pythonProject/animal_system/animal_dataset  # 使用绝对路径
+train: images/train
+val: images/val
+
+nc: 5
+names: ['elephant', 'monkey', 'peacock', 'tiger', 'wolf']
+
+# 高级增强（Ultralytics内部处理）
+augmentation:
+  albumentations:
+    - Blur(p=0.1)
+    - RandomGamma(p=0.2)
+    - RGBShift(p=0.3)
+
+roboflow:
+  workspace: linck
+  project: animal-k9jia
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/linck/animal-k9jia/dataset/2

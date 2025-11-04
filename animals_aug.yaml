@@ -1,0 +1,17 @@
+train: images\images_aug
+val: images\images_aug
+nc: 5
+names:
+- elephant
+- monkey
+- peacock
+- tiger
+- wolf
+augmentation:
+  albumentations:
+  - Blur:
+      p: 0.1
+  - RandomGamma:
+      p: 0.2
+  - RGBShift:
+      p: 0.3
